@@ -1,0 +1,23 @@
+{
+  "default_min_drop": 150,
+  "products": [
+    {
+      "id": "edifice-efr575d-flipkart",
+      "name": "Casio Edifice EFR-575D-4ADF",
+      "store": "flipkart",
+      "url": "https://www.flipkart.com/casio-efr-575d-4adf-edifice-digital-watch-men/p/itmc5e87b83e4bfa?pid=WATHHW9HFEFENQ58"
+    },
+    {
+      "id": "edifice-efr575d-amazon",
+      "name": "Casio Edifice EFR-575D-4ADF",
+      "store": "amazon",
+      "url": "https://www.amazon.in/dp/B0GV4YP32T"
+    },
+    {
+      "id": "enticer-mtp1302-amazon",
+      "name": "Casio Enticer MTP-1302 (B0D9RXDKXF)",
+      "store": "amazon",
+      "url": "https://www.amazon.in/dp/B0D9RXDKXF?th=1"
+    }
+  ]
+}
