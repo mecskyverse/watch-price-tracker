@@ -1,8 +1,14 @@
 # Watch price tracker
 
-Checks Amazon.in and Flipkart prices every ~15 minutes on GitHub Actions and
-sends an alert when a price drops by at least ₹150 (`default_min_drop` in
-`products.json`; set `"min_drop"` on a product to override it).
+Checks Flipkart prices every ~15 minutes on GitHub Actions and sends an alert
+when a price drops by at least ₹150 (`default_min_drop` in `products.json`;
+set `"min_drop"` on a product to override it).
+
+**Amazon.in is tracked with [Keepa](https://keepa.com) instead.** Amazon shows a
+captcha to GitHub Actions' datacenter IPs, so the script can't read it from
+there. The Keepa links are in `products.json` under `amazon_via_keepa`. The
+Amazon parser is still in `tracker.py` and works from a home connection, if
+you ever run it somewhere else.
 
 You get an alert when:
 - a price falls ₹150+ below the last price you were alerted at (or the first price seen)
