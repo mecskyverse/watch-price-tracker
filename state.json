@@ -7,14 +7,6 @@
       "last_price": 8994,
       "in_stock": true,
       "last_ok_date": "2026-12-16"
-    },
-    "edifice-efr575d-amazon": {
-      "fail_count": 1,
-      "last_error": "Amazon showed a captcha (IP is being blocked)"
-    },
-    "enticer-mtp1302-amazon": {
-      "fail_count": 1,
-      "last_error": "Amazon showed a captcha (IP is being blocked)"
     }
   },
   "last_run_date": "2026-12-16"
