@@ -1,7 +1,7 @@
 {
   "products": {
     "edifice-efr575d-flipkart": {
-      "fail_count": 1,
+      "fail_count": 2,
       "baseline": 8994,
       "lowest": 8994,
       "last_price": 8994,
