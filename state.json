@@ -1,13 +1,14 @@
 {
   "products": {
     "edifice-efr575d-flipkart": {
-      "fail_count": 0,
+      "fail_count": 1,
       "baseline": 8994,
       "lowest": 8994,
       "last_price": 8994,
       "in_stock": true,
-      "last_ok_date": "2026-12-24"
+      "last_ok_date": "2026-12-24",
+      "last_error": "HTTP 429"
     }
   },
-  "last_run_date": "2026-12-24"
+  "last_run_date": "2026-12-25"
 }
