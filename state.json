@@ -4,10 +4,10 @@
       "fail_count": 0,
       "baseline": 8994,
       "lowest": 8994,
-      "last_price": 8994,
-      "in_stock": true,
-      "last_ok_date": "2026-12-26"
+      "last_price": null,
+      "in_stock": false,
+      "last_ok_date": "2026-12-27"
     }
   },
-  "last_run_date": "2026-12-26"
+  "last_run_date": "2026-12-27"
 }
